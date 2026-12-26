@@ -1,0 +1,2 @@
+import {ArrowRight} from "lucide-react";
+export default function ServiceCard({service,actionLabel="View",onAction}){return <article className="service-card"><div className="service-icon">{service.icon}</div><small className="tag">{service.category}</small><h3>{service.name}</h3><p>{service.description}</p><div className="card-bottom"><b>₹{service.price}</b><button onClick={onAction}>{actionLabel} <ArrowRight size={14}/></button></div></article>;}

@@ -1,0 +1,2 @@
+import {Link} from "react-router-dom";import {Wrench} from "lucide-react";
+export default function Brand(){return <Link to="/" className="brand"><span className="brand-icon"><Wrench size={18}/></span>Serve<span>Ease</span></Link>;}

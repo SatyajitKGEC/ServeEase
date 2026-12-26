@@ -1,0 +1,2 @@
+import {Outlet,Link} from "react-router-dom";import Brand from "../components/common/Brand";
+export default function PublicLayout(){return <><header className="top wrap"><Brand/><nav><a href="/#services">Services</a><a href="/#how">How it works</a><a href="/#about">About</a></nav><div><Link className="btn ghost" to="/login">Log in</Link><Link className="btn primary" to="/register">Get started</Link></div></header><Outlet/></>;}

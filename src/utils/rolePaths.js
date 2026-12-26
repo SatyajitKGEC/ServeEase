@@ -1,0 +1,5 @@
+export function getDashboardLinks(role){
+ if(role==="Admin") return [{label:"Overview",path:"/admin",icon:"dashboard"},{label:"Bookings",path:"/admin/bookings",icon:"calendar"},{label:"Users",path:"/admin/users",icon:"users"},{label:"Providers",path:"/admin/providers",icon:"wrench"},{label:"Services",path:"/admin/services",icon:"briefcase"},{label:"Reviews & complaints",path:"/admin/feedback",icon:"star"}];
+ if(role==="Technician" || role==="Provider") return [{label:"Overview",path:"/provider",icon:"dashboard"},{label:"Job requests",path:"/provider/jobs",icon:"clipboard"},{label:"My services",path:"/provider/services",icon:"briefcase"},{label:"Availability",path:"/provider/availability",icon:"calendar"},{label:"Reviews",path:"/provider/feedback",icon:"star"}];
+ return [{label:"Overview",path:"/customer",icon:"dashboard"},{label:"Find services",path:"/customer/find-services",icon:"search"},{label:"My bookings",path:"/customer/bookings",icon:"calendar"},{label:"My reviews",path:"/customer/feedback",icon:"star"},{label:"My profile",path:"/customer/profile",icon:"user"}];
+}

@@ -1,0 +1,2 @@
+import {Link} from "react-router-dom";import {UserRound} from "lucide-react";import Brand from "../../components/common/Brand";
+export default function RegisterPage(){return <div className="auth"><Brand/><div className="register"><div className="login-icon"><UserRound/></div><h2>Create your account</h2><p>Registration will be connected to the backend in the next development step.</p><p>For this frontend demo, use one of the sample accounts.</p><Link className="btn primary full" to="/login">Go to login</Link></div></div>;}

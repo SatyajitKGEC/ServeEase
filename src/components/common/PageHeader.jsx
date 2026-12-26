@@ -1,0 +1,1 @@
+export default function PageHeader({kicker,title,description,action}){return <div className="page-head"><div><small className="eyebrow">{kicker}</small><h1>{title}</h1><p>{description}</p></div>{action}</div>;}
